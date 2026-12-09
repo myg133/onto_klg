@@ -1,0 +1,2 @@
+#!/bin/sh
+exec "${ONTO_BIN:-$HOME/.onto/bin/onto}" mcp

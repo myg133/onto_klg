@@ -1,0 +1,6 @@
+{
+  "name": "onto-kb",
+  "version": "0.1.1",
+  "description": "Local ontology knowledge base and long-term memory: build, reason, recall, review, and retract with provenance.",
+  "mcpServers": "./mcp.json"
+}

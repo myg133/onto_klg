@@ -1,0 +1,24 @@
+{
+  "name": "onto-local",
+  "owner": {
+    "name": "onto-kb"
+  },
+  "metadata": {
+    "description": "Local ontology knowledge base plugin"
+  },
+  "plugins": [
+    {
+      "name": "onto-kb",
+      "description": "Ontology knowledge base and long-term memory",
+      "source": "./plugin/onto-kb",
+      "category": "productivity",
+      "keywords": [
+        "ontology",
+        "knowledge-base",
+        "memory",
+        "mcp"
+      ],
+      "version": "0.1.1"
+    }
+  ]
+}

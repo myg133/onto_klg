@@ -1,0 +1,11 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "onto-kb": {
+      "type": "stdio",
+      "command": "${PLUGIN_ROOT}/bin/onto-mcp.cmd",
+      "args": [],
+      "timeout": 600000
+    }
+  }
+}
